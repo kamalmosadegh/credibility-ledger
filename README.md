@@ -4,7 +4,7 @@ Every technical claim I make, with the measured proof behind it, its current sta
 
 The rule for this page: a number is only listed if it was measured and can be re-run or checked by someone else. Where no independent verifier exists yet, the table says so instead of inventing one. Failures stay on record at the bottom. They are not deleted when something better comes along.
 
-Last updated: 2026-12-10.
+Last updated: 2026-12-11.
 
 ## The ledger
 
@@ -20,6 +20,7 @@ Last updated: 2026-12-10.
 | mcpdoctor diagnoses silent MCP connection failures | Listed on mcpservers.org. Benchmark (2026-11-29): 20/20 diagnoses correct, median 0.08s, total 8.64s for 20 cases. 51 real tests. Repo: 0 stars. Install is from source — PyPI package not yet published. | [Listing](https://mcpservers.org/servers/kamalmosadegh/mcpdoctor) · [Repo](https://github.com/kamalmosadegh/mcpdoctor) | Directory listing (independent) | VERIFIED |
 | OpenCode quality-fix skill beats the biggest skill repos | Benchmark run #5: ours 28/30, tied 1st with mattpocock/skills. Run #12 (2026-12-06) scored 27/30, tied 1st four-way — the >28 bar for updating public claims was not cleared. T02 remains unsolved by every skill. | [Repo](https://github.com/kamalmosadegh/opencode-skills) | Blind scoring; reproducible benchmark | VERIFIED |
 | Gold Suite MT5 Module 1 (SELL-only, $29) | Backtest: SELL-only +$196.77 net, profit factor 1.93, 48 trades, 3.86:1 realized R:R. Checkout block is live in the README. First buyer still pending. | [Repo README](https://github.com/kamalmosadegh/gold-suite) | Mohsin Raza (MQL developer; per-buyer account-locked build) | VERIFIED (backtest) / PENDING (first buyer) |
+| pdf-slice beats five bigger PDF extractors on a same-day benchmark | Backtest loop completed 2026-12-11 (10 rounds, hard stop enforced). Final same-day apples-to-apples re-measurement of six locally runnable extractors (refs v2.1; combined = 0.7×synthetic + 0.3×olmOCR rate; 22 synthetic fixtures + 116 olmOCR-Bench assertions; LlamaParse unmeasured — paid API): pdf-slice 84.5 (synthetic 100.0, olmOCR 56/116 = 48.3%, 0 silent errors), Marker 73.0, MinerU-flash 71.5, Docling 64.7, MarkItDown 57.4, Unstructured 50.1. Honest losses: the +20 lead target was NOT met — final lead +11.5, inside the retargeted +10–15 band; the olmOCR leg is still lost (48.3% vs Docling 62.9%); handwriting and tiny text are the named weaknesses. Code merged to main (deeded3); tests 27/27 green. | [Repo](https://github.com/kamalmosadegh/pdf-slice) (README carries the six-tool table) | Self-measured; reproducible — fixtures, harness and final results recorded; no independent runner yet | VERIFIED |
 
 ## Caveats, stated plainly
 
